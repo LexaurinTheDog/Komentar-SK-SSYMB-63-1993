@@ -110,7 +110,7 @@ Odsek 4 umožňuje používať štátny znak aj iným fyzickým a právnickým o
 
 Odsek 5 obmedzuje cirkevné a súkromné školy (poznámka [4a] odkazuje na § 3 písm. q) zákona č. 245/2008 Z. z.) na použitie štátneho znaku ako podtlače na školských vysvedčeniach v súlade s § 5 ods. 1. Na označenie budov či pečiatok tieto školy štátny znak používať nesmú.
 
-Odsek 6 vymenúva predmety, ktoré sa štátnym znakom označujú: hranice štátu, budovy štátnych orgánov a ďalších ustanovizní, volebné, zasadacie a úradné miestnosti, obradné siene a slovenské národné pamätníky, insígnie, rady a vyznamenania, listiny a pečate, úradné preukazy, chránené veci a územia, štátne ceniny a Zbierku zákonov. Formulácia „sa používa“ vyjadruje povinnosť, nie len oprávnenie. Podrobnosti k budovám a listinám obsahujú § 4 až § 6. Písmeno c) a písmeno i) sa v zdrojovom texte končia bodkou namiesto čiarky; na obsahu výpočtu to nič nemení.
+Odsek 6 vymenúva predmety, ktoré sa štátnym znakom označujú: hranice štátu, budovy štátnych orgánov a ďalších ustanovizní, volebné, zasadacie a úradné miestnosti, obradné siene a slovenské národné pamätníky, insígnie, rady a vyznamenania, listiny a pečate, úradné preukazy, chránené veci a územia, štátne ceniny a Zbierku zákonov. Formulácia „sa používa“ vyjadruje povinnosť, nie len oprávnenie. Podrobnosti k budovám a listinám obsahujú § 4 až § 6. Písmeno c) v odseku 1 a písmeno i) v odseku 6 sa v zdrojovom texte končia bodkou namiesto čiarky; na obsahu výpočtu to nič nemení.
 
 Porušenie odsekov 3 až 6 môže okresný úrad sankcionovať pokutou uloženou právnickej osobe (§ 14 ods. 1).
 

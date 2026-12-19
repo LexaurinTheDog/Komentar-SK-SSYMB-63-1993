@@ -28,7 +28,7 @@ Príloha znázorňuje usporiadanie troch pozdĺžnych pruhov (biely, modrý, če
 
 > Príloha č. 3 Prevziať prílohu - Príloha č. 3
 
-Príloha č. 3 obsahuje vyobrazenie štátnej zástavy a koruhvy Slovenskej republiky, na ktoré odkazuje § 10 ods. 3. Na Slov-Lexe je dostupná ako samostatný súbor, preto jej grafický obsah nie je súčasťou doslovného znenia v tomto komentári.
+Príloha č. 3 obsahuje vyobrazenie štátnej zástavy a koruhvy Slovenskej republiky, na ktoré odkazuje § 10 ods. 3. Slov-Lex ju sprístupňuje len ako súbor na prevzatie, a preto doslovné znenie v komentári obsahuje iba jej označenie.
 
 Príloha ilustruje rozdiel medzi zástavou pevne spojenou so žrďou a koruhvou zavesenou na priečnom rahne, na ktorej je štátny znak vo zvislej polohe (§ 10 ods. 1 a 2). Keďže zákon pri zástave neustanovuje pevný pomer strán, ale len hornú hranicu dĺžky (trojnásobok šírky), príloha slúži najmä ako vzor usporiadania pruhov a polohy štátneho znaku, napríklad pre zástavy umiestňované v školách a rokovacích miestnostiach zastupiteľstiev (§ 13a ods. 1 a 3).
 
@@ -38,7 +38,7 @@ Príloha ilustruje rozdiel medzi zástavou pevne spojenou so žrďou a koruhvou 
 
 > Príloha č. 4 Prevziať prílohu - Príloha č. 4
 
-Príloha č. 4 obsahuje vyobrazenie štátnej pečate Slovenskej republiky, na ktoré odkazuje § 12 ods. 4. Na Slov-Lexe je dostupná ako samostatný súbor, preto jej grafický obsah nie je súčasťou doslovného znenia v tomto komentári.
+Príloha č. 4 obsahuje vyobrazenie štátnej pečate Slovenskej republiky, na ktoré odkazuje § 12 ods. 4. Grafickú predlohu pečate možno prevziať z portálu Slov-Lex ako osobitný súbor; v citovanom texte je uvedený len odkaz na ňu.
 
 Príloha znázorňuje prvky opísané v § 12 ods. 1: okrúhly tvar s priemerom 45 mm, štátny znak s farbami vyznačenými heraldickým šrafovaním, kruhopis „Slovenská republika“ a lipový lístok v dolnej časti kruhopisu. Je predlohou pre pečatidlo, ktoré uschováva prezident Slovenskej republiky (§ 12 ods. 3), a pomáha odlíšiť štátnu pečať od úradných pečiatok so štátnym znakom podľa § 6.
 
