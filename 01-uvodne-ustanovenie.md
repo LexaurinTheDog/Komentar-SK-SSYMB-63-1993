@@ -21,3 +21,8 @@ Odsek 2 zakladá všeobecnú povinnosť každého zachovávať úctu k štátnym
 Odsek 3 rozširuje pôsobnosť zákona na elektronickú komunikáciu a digitálne vyobrazenie. Pravidlá o podobe štátneho znaku (§ 2) a štátnej vlajky (§ 7), ako aj požiadavka dôstojnosti, sa tak uplatnia na webových sídlach, v elektronických dokumentoch, aplikáciách či sociálnych sieťach rovnako ako v listinnej alebo hmotnej podobe.
 
 Príklad: Obchodná spoločnosť umiestni na svoju webovú stránku deformované vyobrazenie štátneho znaku ako súčasť reklamného banneru. Hoci ide len o digitálne vyobrazenie, podľa odseku 3 sa naň zákon vzťahuje a posúdi sa najmä podľa § 3 ods. 4.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Tdo/68/2015](https://www.nsud.sk/data/att/c63/594781.6d2521.pdf) — 13. 7. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Tdo-68-2015.md)
+  > „Z vyhlásenia členských štátov vrátane Slovenskej republiky k symbolom Európskej únie v konsolidovanom znení Zmlúv o Európskej únii a jej fungovaní a Charty základných práv Európskej únie pod bodom C 52 (str. 355) vyplýva, že vlajka predstavujúca kruh dvanástich zlatých hviezd na modrom pozadí, hymna vychádzajúca z „Ódy na radosť“ z Deviatej symfónie Ludwiga van Beethovena, heslo „Zjednotení v rozmanitosti“, euro ako mena Európskej únie a deň Európy 9. máj budú pre ne naďalej symbolmi spoločnej príslušnosti občanov k Európskej únii a ich spojenia s ňou. K ochrane týchto symbolov členské štáty nezaujali žiadne stanovisko. Európska únia nie je štát, a preto nie je možné jej symboly považovať za štátne a poskytovať im trestnoprávnu ochranu.“

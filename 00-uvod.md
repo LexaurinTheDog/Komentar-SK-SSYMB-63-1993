@@ -59,7 +59,7 @@ Nadpisy v zdrojovom znení na Slov-Lexe radia § 12 až § 13b pod nadpis „Sp�
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 24. 5. 2019) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon; poznámky pod čiarou majú informatívny charakter a niektoré z nich odkazujú na predpisy v podobe, v akej boli uvedené pri ich vložení do zákona. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 24. 5. 2019) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon; poznámky pod čiarou majú informatívny charakter a niektoré z nich odkazujú na predpisy v podobe, v akej boli uvedené pri ich vložení do zákona. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu.
 
 ## Licencia a výhrada
 

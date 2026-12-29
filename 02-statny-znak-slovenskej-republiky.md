@@ -180,6 +180,12 @@ Odsek 3 upravuje postavenie orgánov územnej samosprávy. Úradnú pečiatku so
 
 Príklad: Obec vydá rozhodnutie v konaní, v ktorom vykonáva štátnu správu podľa osobitného predpisu, a opatrí ho pečiatkou so štátnym znakom — postupuje správne. Ak by rovnakú pečiatku použila na pozvánke na obecné slávnosti, išlo by o porušenie odseku 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/44/2012](https://obcan.justice.sk/content/public/item/4728ebe3-7d6b-4f83-b3ff-73a85b6c5c5e) — 27. 11. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-44-2012.md)
+  > „Odvolací súd dopĺňa, že žiadna zákonná norma nepredpisuje pre procesné podanie štátneho orgánu v konaní o žalobe proti jeho rozhodnutiu, aby bolo opatrené odtlačkom úradnej pečiatky so štátnym znakom (porovnaj § 5 ods. 2 písm. b) zákona č. 63/1993 Z. z. o štátnych symboloch Slovenskej republiky a ich používaní v znení neskorších predpisov), hoci to odvolací súd v praxi považuje za vhodné a zodpovedajúce významu správneho súdnictva, v ktorom sa preskúmava zákonnosť už vydaného rozhodnutia správneho orgánu, ktoré zásadne odtlačok úradnej pečiatky obsahovať musí“
+  *Poznámka:* Rozhodnutie bolo vydané v konaní podľa Občianskeho súdneho poriadku, ktorý v správnom súdnictve nahradil Správny súdny poriadok (zákon č. 162/2015 Z. z.).
+
 ### § 6 — Štátny znak na úradných pečiatkach
 
 **Znenie predpisu:**
